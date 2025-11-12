@@ -1,0 +1,45 @@
+alerts:
+  discord:
+    webhook_url: ''
+  enabled: false
+  top_n: 5
+dex_filters:
+  max_age_days: 14
+  min_change24_pct: 20.0
+  min_liquidity_usd: 50000.0
+  min_volume24_usd: 200000.0
+filters:
+  adx_min: 18.0
+  catalyst_days_back: 3
+  catalyst_keywords:
+  - fda
+  - phase
+  - trial
+  - clinical
+  - data
+  - partnership
+  - acquisition
+  - license
+  - uplist
+  - offering
+  - strategic
+  dist_52w_max: 3.0
+  earnings_filter: false
+  include_otc: false
+  min_avg_vol: 1000000
+  price_max: 5.0
+  price_min: 0.2
+  require_pattern: true
+  require_trend: true
+  rr_min: 1.2
+  rsi_max: 75.0
+  rsi_min: 40.0
+  rvol_min: 2.0
+  volume_surge_ratio: 1.5
+  weekly_trend: true
+providers:
+  finnhub: false
+  polygon: false
+relaxation:
+  max_passes: 20
+  min_candidates: 5
